@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #1B5E3C;
+  --color-section: #344E41;
+  --color-background: #F7F5F0;
+  --color-text: #1F2933;
+  --color-text-light: #FFFFFF;
+  --color-shadow: #1A1A1A;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  text-align: center;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.hero-section {
+  background-image: url('./images/main-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.hero-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+  background-color: var(--color-primary);
+  padding: 5px 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-shadow: 0px 0px 1px rgba(0, 0, 0, 0.5);
+}
+.hero-text {
+  font-size: 18px;
+  background-color: var(--color-section);
+  color: white;
+  padding: 5px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  max-width: 400px;
+}
+
+.activity-section {
+  padding: 80px 20px;
+  background-color: var(--color-section);
+  color: white;
+}
+.activity-section h2 {
+  font-size: 25px;
+  margin-bottom: 50px;
+  text-shadow: 0px 0px 1px rgba(0, 0, 0, 0.5);
+}
+
+.activity-grid {
+  display: grid;
+  max-width: 900px;
+  margin: 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.activity-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 10px;
+}
+.activity-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 22px;
+}
+.activity-card-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.activity-card-text {
+  font-size: 16px;
+  font-weight: normal;
+  text-align: center;
+}
+.guide-section {
+  padding: 80px 20px;
+  background-color: var(--color-background);
+}
+.guide-card {
+  padding: 30px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: var(--color-primary);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 0px var(--color-shadow);
+}
+.guide-img {
+  width: 45%;
+}
+.guide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.guide-info {
+  flex: 1;
+}
+.guide-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: var(--color-text-light);
+}
+.guide-text {
+  font-size: 16px;
+  font-style: italic;
+  color: var(--color-text-light);
+  margin-bottom: 26px;
+}
+.guide-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--color-text-light);
+  margin-bottom: 50px;
+}
