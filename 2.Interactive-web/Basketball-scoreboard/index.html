@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basketball Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="score-board__section">
+    <div class="container">
+      <h1 class="score-board__title">Basketball Leaderboard</h1>
+      <div class="score-board__timer">
+        <p id="timer">00:00</p>
+      </div>
+
+      <div class="score-board__grid">
+        <div class="score-board__home grid-column">
+          <h2>Home</h2>
+          <p id="home-score">0</p>
+          <p class="home-fouls">Fouls: <span>0</span></p>
+          <p class="home-timeout">Timeouts: <span>0</span></p>
+          <div class="pre-buttons">
+            <button data-team="home-score" data-value="1">+1</button>
+            <button data-team="home-score" data-value="2">+2</button>
+            <button data-team="home-score" data-value="3">+3</button>
+          </div>
+          <button id="home-timeout-btn" data-value="1">Timeout</button>
+        </div>
+
+        <div class="score-board__guest grid-column">
+          <h2>Guest</h2>
+          <p id="guest-score">0</p>
+          <p class="guest-fouls">Fouls: <span>0</span></p>
+          <p class="guest-timeout">Timeouts: <span>0</span></p>
+          <div class="pre-buttons">
+            <button data-team="guest-score" data-value="1">+1</button>
+            <button data-team="guest-score" data-value="2">+2</button>
+            <button data-team="guest-score" data-value="3">+3</button>
+          </div>
+          <button id="guest-timeout-btn" data-value="1">Timeout</button>
+        </div>
+      </div>
+
+      <div class="score-board__reset">
+        <button id="new-game-btn" onclick="newGame()">New Game</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
