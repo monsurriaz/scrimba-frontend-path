@@ -1,0 +1,296 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: #10b981;
+  --color-primary-hover: #059669;
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-border: #334155;
+  --color-success: #22c55e;
+  --range-progress: 50%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-size: 0.875rem;
+}
+
+input:focus-visible {
+  outline: 0;
+}
+
+.password-generator-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: var(--color-background);
+}
+
+.password-card {
+  width: min(100%, 420px);
+  padding: 28px 34px 50px;
+  background-color: var(--color-surface);
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.password-card__top {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+.password-title {
+  font-family: 'Karla', sans-serif;
+  font-size: clamp(1.5rem, 2vw, 2rem);;
+  line-height: 0.98;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+}
+.password-title span {
+  color: var(--color-primary)
+}
+
+.password-text {
+  color: var(--color-text-secondary);
+  font-size: 0.95;
+  margin-bottom: 24px;
+}
+
+.generate-btn {
+  border: none;
+  background-color: var(--color-primary);
+  color: var(--color-text-primary);
+  padding: 10px 15px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-out;
+}
+
+.generate-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.generate-btn:active {
+  transform: scale(0.9);
+}
+
+.password-card__bottom {
+  padding-top: 18px;
+  position: relative;
+}
+
+.password-length__wrapper {
+  margin-bottom: 20px;
+}
+
+.password-length__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.password-length__label label, .password-length__label span, .password-option__label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+#password-length {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    var(--color-primary) 0%,
+    var(--color-primary) var(--range-progress),
+    var(--color-border) var(--range-progress),
+    var(--color-border) 100%
+  );
+  cursor: pointer;
+}
+
+#password-length::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  cursor: pointer;
+}
+
+#password-length::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.password-options {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.password-option {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.password-option:last-child {
+  margin-bottom: 0;
+}
+
+.password-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.password-option__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.password-option__label .custom-check {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--color-text-secondary);
+  border-radius: 3px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.password-option input:checked+.password-option__label .custom-check {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.password-option input:focus-visible + .password-option__label .custom-check {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.password-option input:checked+.password-option__label .custom-check:after {
+  position: absolute;
+  content: "";
+  width: 4px;
+  height: 9px;
+  border-width: 0;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(45deg);
+  top: 2px;
+  left: 5px;
+}
+
+.password-display__box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: transparent;
+  margin-bottom: 8px;
+}
+
+.password-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1rem, 1.2vw, 1.5rem);;
+  color: var(--color-primary);
+}
+
+.password-copy-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.password-copy-btn:hover {
+  background-color: var(--color-border);
+}
+
+.password-copy-btn svg {
+  width: 20px;
+  height: 20px;
+  display: none;
+  fill: currentColor;
+}
+
+#password-copy__success {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: rgba(34, 197, 94, 0.12);
+  color: var(--color-success);
+  font-size: 0.9rem;
+  border-radius: 5px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+#password-copy__success.show-success {
+  opacity: 1;
+  visibility: visible;
+}
+
+#password-copy__success svg {
+  height: 18px;
+  width: 18px;
+  flex-shrink: 0;
+  padding: 2px;
+  border: 1.5px solid var(--color-success);
+  border-radius: 50%;
+  fill: currentColor;
+}
+
+.password-copy__success-text {
+  font-weight: 500;
+  font-size: 0.75;
+}
+
