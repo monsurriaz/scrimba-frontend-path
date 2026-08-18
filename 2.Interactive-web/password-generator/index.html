@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Password Generator</title>
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
@@ -13,58 +14,63 @@
   <div class="password-generator-section">
     <div class="password-card">
       <div class="password-card__top">
-        <h1 class="password-title">Generate a <br><span class="accent-text">random password</span></h1>
-        <p class="password-text">Never use an insecure password again!</p>
-  
-        <button id="generate-btn" class="generate-btn">Generate Password</button>
-      </div>
-      <div class="password-card__bottom">
-        <div class="password-length__wrapper">
-          <div class="password-length__label">
-            <label for="password-length">Password Length</label>
-            <span id="password-length-value">12</span>
-          </div>
-          <input type="range" id="password-length" min="4" max="20" value="12" step="1">
-        </div>
-        <ul class="password-options">
-          <li class="password-option">
-            <input type="checkbox" id="include-numbers" class="password-option__checkbox" checked>
-            <label for="include-numbers" class="password-option__label">
-              <span class="custom-check"></span>
-              <span class="check-text">Include numbers</span>
-            </label>
-          </li>
-          <li class="password-option">
-            <input type="checkbox" id="include-symbols" class="password-option__checkbox" checked>
-            <label for="include-symbols" class="password-option__label">
-              <span class="custom-check"></span>
-              <span class="check-text">Include symbols</span>
-            </label>
-          </li>
-        </ul>
+        <h1 class="password-card__title">Generate a <br><span class="accent-text">random password</span></h1>
+        <p class="password-card__text">Never use an insecure password again!</p>
+
         <div class="password-display__box">
-          <input type="text" id="password-display-el" class="password-input" readonly aria-label="Generated password">
-          <button type="button" id="password-copy-btn" class="password-copy-btn" aria-label="Copy password">
+          <input type="text" id="password-display-el" class="password-input__field" readonly aria-label="Generated password">
+          <button type="button" id="password-copy-btn" class="password-copy__btn" aria-label="Copy password">
             <svg id="password-copy-el" viewBox="0 0 20 20" fill="none"><path d="M6.45833 2.5C4.27208 2.5 2.5 4.27208 2.5 6.45833V13.6914C2.5 14.2485 2.77844 14.769 3.24219 15.0781L3.75 15.4167V6.45833C3.75 4.9625 4.9625 3.75 6.45833 3.75H15.4167L15.0781 3.24219C14.7694 2.77844 14.2489 2.5 13.6914 2.5H6.45833ZM6.875 4.58333C5.61676 4.58333 4.58333 5.61676 4.58333 6.875V15.2083C4.58333 16.4666 5.61676 17.5 6.875 17.5H15.2083C16.4666 17.5 17.5 16.4666 17.5 15.2083V6.875C17.5 5.61676 16.4666 4.58333 15.2083 4.58333H6.875ZM6.875 5.83333H15.2083C15.7909 5.83333 16.25 6.29241 16.25 6.875V15.2083C16.25 15.7909 15.7909 16.25 15.2083 16.25H6.875C6.29241 16.25 5.83333 15.7909 5.83333 15.2083V6.875C5.83333 6.29241 6.29241 5.83333 6.875 5.83333Z" fill="currentColor"></path></svg>
             <svg id="password-copied-el" xmlns="http://www.w3.org/2000/svg" viewBox="0,0,256,256">
               <g fill="#22c55e" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none" text-anchor="none" style="mix-blend-mode: normal"><g transform="scale(5.33333,5.33333)"><path d="M40.6,12.1l-23.6,23.6l-9.6,-9.6l-2.8,2.9l12.4,12.3l26.4,-26.4z"></path></g></g>
             </svg>
           </button>
         </div>
-        <div id="password-copy__success" role="status" aria-live="polite">
-          <svg 
-            id="password-copy" 
-            xmlns="http://www.w3.org/2000/svg" 
-            viewBox="0 0 48 48"
-          >
-            <path d="M40.6,12.1l-23.6,23.6l-9.6,-9.6l-2.8,2.9l12.4,12.3l26.4,-26.4z"/>
-          </svg>
-          <p class="password-copy__success-text">Copied to clipboard!</p>
+      </div>
+
+      <div class="password-card__bottom">
+
+        <div class="password-length__wrapper">
+          <div class="password-length__label">
+            <label for="password-length">Password Length</label>
+            <span id="password-length-value">12</span>
+          </div>
+          <input type="range" id="password-length-el" min="4" max="20" value="12" step="1">
+        </div>
+
+        <ul class="password-options">
+          <li class="password-option">
+            <input type="checkbox" id="include-uppercase" class="password-option__checkbox" checked>
+            <label for="include-uppercase" class="password-option__label">
+              <span class="custom-check"></span>
+              <span class="check-text">Include uppercase (e.g. A-Z)</span>
+            </label>
+          </li>
+          <li class="password-option">
+            <input type="checkbox" id="include-numbers" class="password-option__checkbox" checked>
+            <label for="include-numbers" class="password-option__label">
+              <span class="custom-check"></span>
+              <span class="check-text">Include numbers (e.g. 0-9)</span>
+            </label>
+          </li>
+          <li class="password-option">
+            <input type="checkbox" id="include-symbols" class="password-option__checkbox">
+            <label for="include-symbols" class="password-option__label">
+              <span class="custom-check"></span>
+              <span class="check-text">Include symbols (e.g. @-/)</span>
+            </label>
+          </li>
+        </ul>
+
+        <div class="button-wrapper">
+          <button id="generate-btn-el" class="password-generate__btn">Generate Password</button>
         </div>
       </div>
     </div>
   </div>
-
+  <footer>
+    <p class="footer-text">Created by <a href="https://github.com/monsurriaz" target="_blank">Monsur Riaz</a></p>
+  </footer>
   <script src="./script.js"></script>
 </body>
 </html>
