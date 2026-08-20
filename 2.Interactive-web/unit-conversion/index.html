@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Conversion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="unit-conversion-section">
+    <div class="container">
+      <div class="conversion-card">
+        <div class="conversion-top">
+          <h1 class="conversion-title">Metric/Imperial Unit Conversion</h1>
+          <input type="text" id="conversion-input-el" value="20">
+          <button id="conversion-btn">Convert</button>
+        </div>
+        <div class="conversion-body">
+          <div class="conversion-items">
+            <div class="conversion-item">
+              <h3 class="unit-title">Length (Meter/Feet)</h3>
+              <div class="converted-unit" id="meter-feet-display-el"></div>
+            </div>
+            <div class="conversion-item">
+              <h3 class="unit-title">Volume (Liters/Gallons)</h3>
+              <div class="converted-unit" id="liter-gallon-display-el"></div>
+            </div>
+            <div class="conversion-item">
+              <h3 class="unit-title">Mass (Kilograms/Pounds)</h3>
+              <div class="converted-unit" id="kilo-pound-display-el"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
