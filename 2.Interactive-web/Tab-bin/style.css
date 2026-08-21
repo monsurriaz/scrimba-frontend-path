@@ -45,6 +45,12 @@ body {
   color: #ffffff;
 }
 
+#delete-btn:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
 .leads-tracker__list {
   list-style-type: none;
   margin-top: 20px;
